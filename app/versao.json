@@ -1,11 +1,9 @@
 {
-  "versao": "2.8.6",
+  "versao": "2.8.7",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Pix na consulta, com QR e copia e cola",
-    "Como estou chegando, antes da sessão",
-    "Botão Entrar libera 10 minutos antes",
-    "Letras maiores nas Preferências",
-    "Anotação por foto e avaliação por aspectos"
+    "Aviso de atualização corrigido",
+    "Editar textos e menus (só a conta dona)",
+    "Pix, chegada antes da sessão e Entrar 10 minutos antes"
   ]
 }
