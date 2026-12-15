@@ -1,9 +1,9 @@
 {
-  "versao": "2.8.7",
+  "versao": "2.8.9",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Aviso de atualização corrigido",
-    "Editar textos e menus (só a conta dona)",
-    "Pix, chegada antes da sessão e Entrar 10 minutos antes"
+    "Agenda com zoom (dois dedos) e seleção de vários horários arrastando",
+    "Lembrete do WhatsApp controlado pelo psicólogo, por paciente e com antecedência personalizada",
+    "Data da sessão ao registrar pagamento"
   ]
 }
