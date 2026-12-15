@@ -1,9 +1,9 @@
 {
-  "versao": "2.8.9",
+  "versao": "2.9.0",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Agenda com zoom (dois dedos) e seleção de vários horários arrastando",
-    "Lembrete do WhatsApp controlado pelo psicólogo, por paciente e com antecedência personalizada",
-    "Data da sessão ao registrar pagamento"
+    "Avaliação da sessão com estrelas e tags",
+    "Fechar dias no mês (férias, recesso, feriado)",
+    "4 horas sem pedir a digital de novo"
   ]
 }
