@@ -1,9 +1,10 @@
 {
-  "versao": "2.9.0",
+  "versao": "2.9.1",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Avaliação da sessão com estrelas e tags",
-    "Fechar dias no mês (férias, recesso, feriado)",
-    "4 horas sem pedir a digital de novo"
+    "Troca de abas mais rápida",
+    "Cadastro avisa e-mail, celular e CPF já usados",
+    "Código pelo WhatsApp para confirmar a conta e entrar",
+    "Avisos da equipe do Senso"
   ]
 }
