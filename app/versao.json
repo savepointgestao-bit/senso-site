@@ -1,10 +1,9 @@
 {
-  "versao": "2.9.2",
+  "versao": "2.9.3",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Widget na tela inicial",
-    "Telas abrem na hora",
-    "Busca de paciente ao marcar consulta",
-    "Horário em rodas de rolagem"
+    "Agenda com aba Lista",
+    "Agenda com novo visual",
+    "Assistente na bolinha do canto"
   ]
 }
