@@ -1,9 +1,10 @@
 {
-  "versao": "2.9.1",
+  "versao": "2.9.2",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Troca de abas mais rápida",
-    "Cadastro avisa e-mail, celular e CPF já usados",
-    "Avisos da equipe do Senso"
+    "Widget na tela inicial",
+    "Telas abrem na hora",
+    "Busca de paciente ao marcar consulta",
+    "Horário em rodas de rolagem"
   ]
 }
