@@ -1,9 +1,9 @@
 {
-  "versao": "2.9.3",
+  "versao": "2.9.4",
   "url": "https://sensogestao.com.br/app/Senso.apk",
   "novidades": [
-    "Agenda com aba Lista",
-    "Agenda com novo visual",
-    "Assistente na bolinha do canto"
+    "Paciente vê pagamento e recibo",
+    "Tela de horários mais simples",
+    "Bloqueio do app em Segurança"
   ]
 }
